@@ -3,6 +3,13 @@ import { vscodeLight, vscodeDark } from '@uiw/codemirror-theme-vscode';
 
 overrideThemes({
   light: { extension: vscodeLight },
-  dark: { extension: vscodeDark },
+  dark: {
+    extension: vscodeDark,
+    colors: {
+      editor: {
+        textColor: '#d4d4d4',
+      },
+    },
+  },
   options: { settingsKey: 'extension.markeditThemeVSCode' },
 });
