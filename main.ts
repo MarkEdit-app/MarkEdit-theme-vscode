@@ -8,6 +8,7 @@ overrideThemes({
     colors: {
       editor: {
         textColor: '#d4d4d4',
+        selectionBackground: '#264f78',
       },
     },
   },
